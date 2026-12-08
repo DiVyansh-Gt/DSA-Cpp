@@ -5,7 +5,7 @@ Sample 1 — Input: 3 10 ⇒ Output: 4 6 8
 Sample 2 — Input: 12 21 ⇒ Output: 14 16 18 20
 */
 
-#include<iostream>
+#include <iostream>
 using namespace std;
 
 int main() {
@@ -14,11 +14,19 @@ int main() {
     cout << "Enter two integers: ";
     cin >> a >> b;
 
-    for(int i = a + 1; i < b; i++) {
-        if(i % 2 == 0) {
+    // Swap to ensure 'a' is the lower bound
+    if (a > b) {
+        int temp = a;
+        a = b;
+        b = temp;
+    }
+
+    for (int i = a + 1; i < b; i++) {
+        if (i % 2 == 0) {
             cout << i << " ";
         }
     }
 
     return 0;
 }
+
