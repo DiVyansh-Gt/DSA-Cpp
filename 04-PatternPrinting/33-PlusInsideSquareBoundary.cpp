@@ -1,3 +1,7 @@
+/*
+Take an odd integer n as input from the user (n ≥ 3). Write a program to print a Plus inside Square Boundary pattern.
+*/
+
 #include<iostream>
 using namespace std;
 
