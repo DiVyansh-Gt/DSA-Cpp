@@ -11,7 +11,7 @@ void fun(int x){
 //     cout<<"Good Morning"<<endl;
 // }
 void fun(int x, int y){
-    cout<<"Kaise ho Sushant"<<endl;
+    cout<<"Kaise ho Divyansh"<<endl;
 }
 int main(){
     fun(); 
