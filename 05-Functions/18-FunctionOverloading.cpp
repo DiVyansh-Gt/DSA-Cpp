@@ -15,4 +15,6 @@ void fun(int x, int y){
 }
 int main(){
     fun(); 
+    fun(7);
+    fun(4,8);
 }
