@@ -38,3 +38,5 @@ int main(){
     }
     print(arr);
 }
+
+// T.C. = O(n)
